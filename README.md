@@ -2,9 +2,8 @@
 
 ### Hi, I'm Matin 👋
 **AI & MLOps Engineer** focused on bridging machine learning research and production-grade software systems.  
-I design and deploy end-to-end ML pipelines, NLP models, and real-time inference APIs with a strong emphasis on explainability, monitoring, and low latency.
+I design and deploy end-to-end ML pipelines, low-latency computer vision engines, and NLP systems with a strong emphasis on optimization, explainability, and reproducibility.
 
-[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-matinzreii-FFD21E?style=flat-square)](https://huggingface.co/matinzreii)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com)
 [![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube)](https://youtube.com)
 
@@ -13,6 +12,11 @@ I design and deploy end-to-end ML pipelines, NLP models, and real-time inference
 ---
 
 ### Featured Projects by Domain
+
+#### 👁️ Computer Vision & Inference Optimization
+| Project | Description & Engineering Highlights | Artifacts & Stack |
+| :--- | :--- | :---: |
+| **[Real-Time Vision & TensorRT Pipeline](https://github.com/matinzreii/TensorRT-Vision-Inference-Pipeline)** | Dual-backend YOLOv8 object detection pipeline achieving **257.6 FPS (`3.88 ms`)** on **NVIDIA Tesla T4** via **TensorRT FP16** (`2.12x` speedup, `0.6094` mAP@0.5) and **72.85%** model compression via **ONNX INT8**, served with **FastAPI**, **Streamlit**, **Docker**, and CI. | `TensorRT` · `ONNX` · `FastAPI` |
 
 #### 🛡️ Production MLOps & Financial AI
 | Project | Description & Engineering Highlights | Live Demo |
@@ -25,20 +29,18 @@ I design and deploy end-to-end ML pipelines, NLP models, and real-time inference
 | **Persian Sentiment Analysis System** | Domain-adapted Persian NLP classification pipeline served via a **FastAPI** backend and interactive Python UI for real-time text inference. | `Completed` |
 | **Autonomous Multi-Agent Analyst** | *(In Progress)* Multi-agent reasoning workflow with structured tool execution and sandboxed code verification. | `Building` |
 
-#### 👁️ Computer Vision & Multimodal Systems
-> *Upcoming implementations in real-time object detection, visual inspection pipelines, and TensorRT inference optimization.*
-
 ---
 
 ### Technical Ecosystem
 
-* **Deep Learning & NLP:** `PyTorch` · `Hugging Face Transformers` · `LangChain` · `vLLM` · `TensorRT`
+* **Deep Learning & Vision:** `PyTorch` · `TensorRT` · `ONNX Runtime` · `OpenCV` · `Ultralytics YOLOv8`
+* **NLP & Agents:** `Hugging Face Transformers` · `LangChain` · `vLLM`
 * **Classical ML & Explainability:** `XGBoost` · `LightGBM` · `Scikit-Learn` · `SHAP` · `Optuna`
-* **MLOps, Serving & Data:** `FastAPI` · `MLflow` · `Evidently AI` · `Docker` · `GitHub Actions` · `Streamlit` · `Pandas`
+* **MLOps, Serving & Infra:** `FastAPI` · `Docker` · `GitHub Actions` · `MLflow` · `Evidently AI` · `Streamlit`
 
 ---
 
 ### Engineering Standards
-* **Zero-Leakage Pipelines:** Strict separation of fit/transform state and reproducible stratified splits.
-* **Explainable & Monitored:** Every production prediction is paired with feature attribution (SHAP) and data drift tracking.
-* **Tested & Containerized:** Automated `pytest` suites and multi-service Docker deployments over raw notebooks.
+* **Hardware-Aware Optimization:** Multi-precision benchmarking (`FP32`, `FP16`, `INT8`) with parity verification and Pareto speed-accuracy profiling.
+* **Production-First Architecture:** Modular Python packages, automated `pytest` suites, and multi-container Docker deployments over raw notebooks.
+* **Explainable & Monitored:** Model predictions paired with latency telemetry, feature attribution (`SHAP`), and data drift tracking.
